@@ -1,9 +1,9 @@
 ---
 name: ✨ Feature Request
 about: Suggest an idea for this project
-title: '[FEATURE] '
-labels: ['enhancement', 'needs-triage']
-assignees: ''
+title: "[FEATURE] "
+labels: ["enhancement", "needs-triage"]
+assignees: ""
 ---
 
 ## ✨ Feature Description
@@ -86,9 +86,9 @@ result = agent.new_feature_method(parameters)
 **Any relevant links, documentation, or examples:**
 
 - Related issues: #
-- Similar implementations: 
-- Documentation: 
-- Research: 
+- Similar implementations:
+- Documentation:
+- Research:
 
 ## 🎨 Mockups / Diagrams
 
@@ -99,6 +99,7 @@ result = agent.new_feature_method(parameters)
 **Implementation considerations:**
 
 ### Proposed Changes
+
 - [ ] **Core Agent**: Changes to main agent logic
 - [ ] **Executor**: New action types or modifications
 - [ ] **Planner**: AI planning enhancements
@@ -106,11 +107,13 @@ result = agent.new_feature_method(parameters)
 - [ ] **Documentation**: Documentation updates needed
 
 ### Breaking Changes
+
 - [ ] This feature requires breaking changes
 - [ ] This feature is backwards compatible
 - [ ] Unsure about compatibility impact
 
 ### Dependencies
+
 - [ ] New external dependencies required
 - [ ] Existing dependencies sufficient
 - [ ] Need to evaluate dependencies

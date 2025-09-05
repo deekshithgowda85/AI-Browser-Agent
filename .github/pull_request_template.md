@@ -26,6 +26,7 @@ Please describe the tests that you ran to verify your changes:
 - [ ] End-to-end testing completed
 
 **Test Configuration**:
+
 - OS: [e.g. Windows 11, Ubuntu 20.04, macOS 12]
 - Python Version: [e.g. 3.9, 3.10, 3.11]
 - Browser: [e.g. Chromium, Firefox]
@@ -33,6 +34,7 @@ Please describe the tests that you ran to verify your changes:
 ## 📋 Checklist
 
 ### Code Quality
+
 - [ ] My code follows the project's style guidelines
 - [ ] I have performed a self-review of my own code
 - [ ] I have commented my code, particularly in hard-to-understand areas
@@ -42,18 +44,21 @@ Please describe the tests that you ran to verify your changes:
 - [ ] New and existing unit tests pass locally with my changes
 
 ### Documentation
+
 - [ ] I have updated the README.md if needed
 - [ ] I have updated relevant docstrings
 - [ ] I have added inline comments for complex logic
 - [ ] I have updated the CHANGELOG.md
 
 ### Security
+
 - [ ] I have considered security implications of my changes
 - [ ] No sensitive information is exposed in code or comments
 - [ ] API keys and secrets are properly handled
 - [ ] Input validation is implemented where necessary
 
 ### Performance
+
 - [ ] I have considered performance implications
 - [ ] No unnecessary API calls are made
 - [ ] Memory usage is optimized
@@ -87,6 +92,7 @@ Add any other context about the pull request here. Include:
 For maintainers reviewing this PR:
 
 #### Review Checklist
+
 - [ ] Code quality and style compliance
 - [ ] Test coverage is adequate
 - [ ] Documentation is updated
@@ -95,6 +101,7 @@ For maintainers reviewing this PR:
 - [ ] Breaking changes are properly documented
 
 #### Testing Checklist
+
 - [ ] Unit tests pass
 - [ ] Integration tests pass
 - [ ] Manual testing completed
@@ -102,6 +109,7 @@ For maintainers reviewing this PR:
 - [ ] AI functionality works as expected
 
 #### Merge Checklist
+
 - [ ] All checks pass
 - [ ] Conflicts are resolved
 - [ ] Commit messages are clear

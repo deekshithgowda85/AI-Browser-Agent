@@ -385,6 +385,7 @@ We welcome contributions! Here's how you can help:
 5. 📤 **Submit** a pull request to `master`
 
 **Branch Strategy:**
+
 - **`master`** - Main development branch (target for PRs)
 - **`main`** - Stable release branch
 - **`feature/*`** - Feature development branches

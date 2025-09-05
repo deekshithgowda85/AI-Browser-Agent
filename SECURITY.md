@@ -4,11 +4,11 @@
 
 We actively support security updates for the following versions:
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.0.x   | ✅ Yes             |
-| 0.9.x   | ✅ Yes             |
-| < 0.9   | ❌ No              |
+| Version | Supported |
+| ------- | --------- |
+| 1.0.x   | ✅ Yes    |
+| 0.9.x   | ✅ Yes    |
+| < 0.9   | ❌ No     |
 
 ## 🚨 Reporting a Vulnerability
 
@@ -23,12 +23,15 @@ We take security vulnerabilities seriously. If you discover a security vulnerabi
 ### Reporting Methods
 
 #### Preferred: GitHub Security Advisories
+
 1. Go to the [Security tab](https://github.com/deekshithgowda85/AI-Browser-Agent/security) of our repository
 2. Click "Report a vulnerability"
 3. Fill out the form with detailed information
 
 #### Alternative: Email
+
 Send an email to: `security@[maintainer-email]` with:
+
 - Subject: "Security Vulnerability in AI-Browser-Agent"
 - Detailed description of the vulnerability
 - Steps to reproduce
@@ -51,6 +54,7 @@ Please provide as much information as possible:
 ### For Users
 
 #### API Key Security
+
 - **Never commit** API keys to version control
 - **Use environment variables** for all sensitive configuration
 - **Rotate API keys** regularly
@@ -58,12 +62,14 @@ Please provide as much information as possible:
 - **Use separate keys** for development and production
 
 #### Browser Security
+
 - **Keep browsers updated** to latest versions
 - **Be cautious with untrusted websites** during automation
 - **Review JavaScript injection** carefully
 - **Use headless mode** in production environments
 
 #### Network Security
+
 - **Use HTTPS** for all API communications
 - **Validate SSL certificates** in production
 - **Consider proxy/VPN** for sensitive operations
@@ -72,6 +78,7 @@ Please provide as much information as possible:
 ### For Developers
 
 #### Code Security
+
 - **Validate all inputs** from users and external sources
 - **Sanitize JavaScript** before injection
 - **Use parameterized queries** for any database operations
@@ -79,6 +86,7 @@ Please provide as much information as possible:
 - **Regular dependency updates** for security patches
 
 #### API Security
+
 - **Rate limiting** is enforced by default
 - **Input validation** on all API endpoints
 - **Proper authentication** for sensitive operations
@@ -89,24 +97,28 @@ Please provide as much information as possible:
 ### Current Security Measures
 
 #### Input Validation
+
 - ✅ User goal validation and sanitization
 - ✅ URL validation before navigation
 - ✅ JavaScript code validation before injection
 - ✅ Selector validation for DOM operations
 
 #### API Security
+
 - ✅ Rate limiting to prevent abuse
 - ✅ Request timeout mechanisms
 - ✅ Error handling without information leakage
 - ✅ Secure HTTP client configuration
 
 #### Browser Security
+
 - ✅ Sandboxed browser execution
 - ✅ Content Security Policy respect
 - ✅ Safe JavaScript injection practices
 - ✅ Proper cleanup of resources
 
 #### Data Protection
+
 - ✅ No persistent storage of sensitive data
 - ✅ Memory cleanup after operations
 - ✅ Secure temporary file handling
@@ -115,18 +127,21 @@ Please provide as much information as possible:
 ### Planned Security Enhancements
 
 #### Authentication & Authorization
+
 - 🔄 User authentication system
 - 🔄 Role-based access control
 - 🔄 API key management interface
 - 🔄 Session management
 
 #### Enhanced Monitoring
+
 - 🔄 Security event logging
 - 🔄 Anomaly detection
 - 🔄 Performance monitoring
 - 🔄 Abuse detection
 
 #### Advanced Protection
+
 - 🔄 Content filtering
 - 🔄 Malware detection
 - 🔄 Advanced rate limiting
@@ -135,21 +150,25 @@ Please provide as much information as possible:
 ## ⚠️ Known Security Considerations
 
 ### JavaScript Injection
+
 - **Risk**: Potential for XSS if malicious code is injected
 - **Mitigation**: Input validation and sandboxed execution
 - **Status**: Actively monitored
 
 ### API Key Exposure
+
 - **Risk**: API keys could be exposed in logs or error messages
 - **Mitigation**: Secure logging practices and error handling
 - **Status**: Implemented
 
 ### Browser Fingerprinting
+
 - **Risk**: Browser automation could be detected by anti-bot systems
 - **Mitigation**: Realistic browser behavior and stealth techniques
 - **Status**: Ongoing improvement
 
 ### Rate Limiting Bypass
+
 - **Risk**: Potential to exceed API rate limits
 - **Mitigation**: Built-in rate limiting and retry mechanisms
 - **Status**: Implemented
@@ -157,12 +176,14 @@ Please provide as much information as possible:
 ## 🔍 Security Auditing
 
 ### Regular Audits
+
 - **Code Review**: All PRs undergo security review
 - **Dependency Scanning**: Automated vulnerability scanning
 - **Static Analysis**: Regular static code analysis
 - **Penetration Testing**: Periodic security testing
 
 ### Vulnerability Management
+
 - **Response Time**: 24-48 hours for initial response
 - **Assessment Time**: 1-7 days for impact assessment
 - **Fix Timeline**: Critical: 24-72 hours, High: 1-2 weeks, Medium: 2-4 weeks
@@ -171,6 +192,7 @@ Please provide as much information as possible:
 ## 📋 Security Checklist
 
 ### For Contributors
+
 - [ ] Code does not expose sensitive information
 - [ ] All user inputs are properly validated
 - [ ] No hardcoded secrets or credentials
@@ -179,6 +201,7 @@ Please provide as much information as possible:
 - [ ] Security implications are considered and documented
 
 ### For Maintainers
+
 - [ ] Regular dependency updates
 - [ ] Security patches are prioritized
 - [ ] Access controls are properly configured
@@ -189,12 +212,15 @@ Please provide as much information as possible:
 ## 📞 Contact Information
 
 ### Security Team
+
 - **Primary Contact**: [Maintainer GitHub Profile]
 - **Response Time**: 24-48 hours
 - **Escalation**: GitHub Security Advisories
 
 ### Emergency Contact
+
 For critical vulnerabilities that pose immediate risk:
+
 - **Method**: GitHub Security Advisories (preferred)
 - **Response**: Within 12 hours
 - **Escalation**: Direct maintainer contact
@@ -202,6 +228,7 @@ For critical vulnerabilities that pose immediate risk:
 ## 🏆 Recognition
 
 ### Security Researcher Credits
+
 We believe in recognizing security researchers who help improve our security:
 
 - **Hall of Fame**: Public recognition for significant contributions
@@ -209,7 +236,9 @@ We believe in recognizing security researchers who help improve our security:
 - **Special Thanks**: Recognition in release notes and documentation
 
 ### Responsible Disclosure
+
 We follow responsible disclosure practices:
+
 - **Coordination**: Work with researchers on disclosure timeline
 - **Credit**: Provide proper attribution
 - **Communication**: Keep researchers updated on fix progress
@@ -217,11 +246,13 @@ We follow responsible disclosure practices:
 ## 📚 Resources
 
 ### Security Guidelines
+
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [Node.js Security Best Practices](https://nodejs.org/en/docs/guides/security/)
 - [Python Security Guidelines](https://python.org/dev/security/)
 
 ### Tools and Resources
+
 - [Snyk Vulnerability Database](https://snyk.io/vuln/)
 - [GitHub Security Advisories](https://github.com/advisories)
 - [CVE Database](https://cve.mitre.org/)

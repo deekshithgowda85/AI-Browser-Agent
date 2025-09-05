@@ -158,38 +158,47 @@ community.
 Our community is built on these core values:
 
 ### 🌍 Inclusivity
+
 We welcome contributors from all backgrounds and skill levels. Everyone deserves to feel safe and respected.
 
 ### 🎓 Learning
+
 We believe in continuous learning and growth. Mistakes are opportunities to learn and improve.
 
 ### 🤝 Collaboration
+
 We achieve more together than alone. We value diverse perspectives and collaborative problem-solving.
 
 ### 🌟 Excellence
+
 We strive for high-quality code, documentation, and community interactions while being understanding of different skill levels.
 
 ### 🚀 Innovation
+
 We encourage creative solutions and new ideas while respecting established practices and standards.
 
 ### 📖 Transparency
+
 We maintain open communication about project decisions, changes, and community matters.
 
 ## 🆘 Resources and Support
 
 ### For New Contributors
+
 - **📚 Read our [Contributing Guidelines](CONTRIBUTING.md)**
 - **🚀 Check out [Good First Issues](https://github.com/deekshithgowda85/AI-Browser-Agent/labels/good%20first%20issue)**
 - **💬 Join our discussions** for questions and support
 - **📖 Review existing code** to understand project patterns
 
 ### For Experienced Contributors
+
 - **🎯 Look for [Help Wanted](https://github.com/deekshithgowda85/AI-Browser-Agent/labels/help%20wanted) issues**
 - **🧪 Help with code reviews** and testing
 - **📚 Contribute to documentation** and tutorials
 - **🤝 Mentor new contributors**
 
 ### Mental Health and Well-being
+
 - **🛟 Remember that this is a volunteer community**
 - **⏰ Respect others' time and availability**
 - **🎯 Focus on constructive communication**
@@ -207,11 +216,13 @@ This Code of Conduct is a living document. We welcome feedback and suggestions f
 ## 📞 Contact Information
 
 ### Code of Conduct Team
+
 - **Primary Contact**: [GitHub Issues](https://github.com/deekshithgowda85/AI-Browser-Agent/issues)
 - **Emergency Contact**: [Maintainer Direct Contact]
 - **Response Time**: Within 48 hours for most issues
 
 ### Escalation Process
+
 1. **Report to community leaders** via preferred method
 2. **Allow 48-72 hours** for initial response
 3. **Escalate to GitHub** if no response or unsatisfied with resolution
@@ -223,7 +234,7 @@ This Code of Conduct is adapted from the [Contributor Covenant][homepage],
 version 2.1, available at
 [https://www.contributor-covenant.org/version/2/1/code_of_conduct.html][v2.1].
 
-Community Impact Guidelines were inspired by 
+Community Impact Guidelines were inspired by
 [Mozilla's code of conduct enforcement ladder][Mozilla CoC].
 
 For answers to common questions about this code of conduct, see the FAQ at

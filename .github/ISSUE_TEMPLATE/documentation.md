@@ -1,9 +1,9 @@
 ---
 name: 📚 Documentation Issue
 about: Report an issue with documentation
-title: '[DOCS] '
-labels: ['documentation', 'needs-triage']
-assignees: ''
+title: "[DOCS] "
+labels: ["documentation", "needs-triage"]
+assignees: ""
 ---
 
 ## 📚 Documentation Issue
@@ -32,11 +32,13 @@ assignees: ''
 **What's wrong with the current documentation?**
 
 ### Current Content
+
 ```
 Paste the current problematic content here
 ```
 
 ### Issue Description
+
 **Clear description of what's wrong, missing, or confusing**
 
 ## ✅ Suggested Improvement
@@ -44,11 +46,13 @@ Paste the current problematic content here
 **What should the documentation say instead?**
 
 ### Proposed Content
+
 ```
 Paste your suggested content here
 ```
 
 ### Rationale
+
 **Why is this change needed? How does it improve the documentation?**
 
 ## 🎯 Target Audience

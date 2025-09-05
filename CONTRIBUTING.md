@@ -40,12 +40,14 @@ This project adheres to a code of conduct that we expect all contributors to fol
 
 1. **Fork the repository** on GitHub
 2. **Clone your fork** locally:
+
    ```bash
    git clone https://github.com/your-username/AI-Browser-Agent.git
    cd AI-Browser-Agent
    ```
 
 3. **Set up the development environment**:
+
    ```bash
    python -m venv .venv
    .\.venv\Scripts\activate  # Windows
@@ -65,6 +67,7 @@ This project adheres to a code of conduct that we expect all contributors to fol
 ### Environment Variables
 
 Create a `.env` file with:
+
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
 GEMINI_API_URL=https://generativelanguage.googleapis.com/v1/models/gemini-2.0-flash:generateContent
@@ -135,6 +138,7 @@ hotfix/critical-security-patch
 ### Before Submitting
 
 1. **Update from master**:
+
    ```bash
    git checkout master
    git pull origin master
@@ -143,6 +147,7 @@ hotfix/critical-security-patch
    ```
 
 2. **Run tests**:
+
    ```bash
    python -m pytest tests/
    ```
@@ -159,25 +164,30 @@ When creating a pull request, please include:
 
 ```markdown
 ## 📝 Description
+
 Brief description of changes
 
 ## 🔧 Type of Change
+
 - [ ] Bug fix (non-breaking change that fixes an issue)
 - [ ] New feature (non-breaking change that adds functionality)
 - [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
 - [ ] Documentation update
 
 ## 🧪 Testing
+
 - [ ] Tests pass locally
 - [ ] Added tests for new functionality
 - [ ] Manual testing completed
 
 ## 📚 Documentation
+
 - [ ] Updated relevant documentation
 - [ ] Added inline code comments
 - [ ] Updated README if needed
 
 ## 🔗 Related Issues
+
 Closes #(issue number)
 ```
 
@@ -199,6 +209,7 @@ Use the bug report template:
 A clear description of what the bug is.
 
 **🔄 Steps to Reproduce**
+
 1. Go to '...'
 2. Click on '....'
 3. Scroll down to '....'
@@ -211,6 +222,7 @@ What you expected to happen.
 What actually happened.
 
 **🖥️ Environment**
+
 - OS: [e.g. Windows 10]
 - Python Version: [e.g. 3.9]
 - Browser: [e.g. Chromium]
@@ -276,35 +288,35 @@ from playwright.async_api import Page
 
 class BrowserAgent:
     """AI-driven browser automation agent.
-    
+
     This class provides intelligent browser automation capabilities
     using AI for decision-making and adaptive execution.
-    
+
     Args:
         api_key: The Gemini API key for AI functionality
         headless: Whether to run browser in headless mode
     """
-    
+
     def __init__(self, api_key: str, headless: bool = False) -> None:
         self.api_key = api_key
         self.headless = headless
         self._page: Optional[Page] = None
-    
+
     async def execute_goal(self, goal: str) -> Dict[str, any]:
         """Execute a natural language goal using AI planning.
-        
+
         Args:
             goal: Natural language description of what to accomplish
-            
+
         Returns:
             Dictionary containing execution results and metadata
-            
+
         Raises:
             ValueError: If goal is empty or invalid
         """
         if not goal.strip():
             raise ValueError("Goal cannot be empty")
-            
+
         # Implementation here...
         return {"success": True, "message": "Goal completed"}
 ```
@@ -345,7 +357,7 @@ from agent.executor import BrowserExecutor
 
 class TestBrowserExecutor:
     """Test cases for BrowserExecutor class."""
-    
+
     @pytest.fixture
     async def executor(self):
         """Create a test executor instance."""
@@ -353,13 +365,13 @@ class TestBrowserExecutor:
         await executor.setup()
         yield executor
         await executor.cleanup()
-    
+
     async def test_goto_success(self, executor):
         """Test successful navigation to URL."""
         result = await executor.handle_goto({"url": "https://example.com"})
         assert result["success"] is True
         assert "example.com" in result["url"]
-    
+
     async def test_goto_invalid_url(self, executor):
         """Test navigation with invalid URL."""
         result = await executor.handle_goto({"url": "invalid-url"})

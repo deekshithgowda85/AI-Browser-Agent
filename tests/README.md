@@ -31,11 +31,13 @@ tests/
 ## 🚀 Running Tests
 
 ### All Tests
+
 ```bash
 pytest
 ```
 
 ### Specific Test Categories
+
 ```bash
 # Unit tests only
 pytest tests/unit/
@@ -51,11 +53,13 @@ pytest tests/test_executor.py::test_goto_success
 ```
 
 ### With Coverage
+
 ```bash
 pytest --cov=agent --cov-report=html
 ```
 
 ### Verbose Output
+
 ```bash
 pytest -v
 ```
@@ -63,18 +67,21 @@ pytest -v
 ## 🧪 Test Categories
 
 ### Unit Tests
+
 - Test individual functions and methods
 - Mock external dependencies
 - Fast execution
 - High coverage
 
 ### Integration Tests
+
 - Test component interactions
 - Use real browser instances
 - Test with real websites (carefully)
 - End-to-end workflows
 
 ### Performance Tests
+
 - Measure execution time
 - Monitor memory usage
 - API call efficiency
@@ -83,6 +90,7 @@ pytest -v
 ## 🔧 Test Configuration
 
 ### Environment Variables
+
 Create a `.env.test` file for test-specific configuration:
 
 ```env
@@ -93,6 +101,7 @@ LOG_LEVEL=DEBUG
 ```
 
 ### Fixtures
+
 Common test fixtures are defined in `conftest.py`:
 
 - `browser_agent`: Configured agent instance
@@ -103,6 +112,7 @@ Common test fixtures are defined in `conftest.py`:
 ## 📝 Writing Tests
 
 ### Test Naming Convention
+
 ```python
 def test_function_name_expected_outcome():
     """Test description."""
@@ -118,26 +128,28 @@ def test_search_with_invalid_query_returns_error():
 ```
 
 ### Test Structure
+
 ```python
 import pytest
 from unittest.mock import AsyncMock, patch
 
 class TestBrowserExecutor:
     """Test cases for BrowserExecutor class."""
-    
+
     async def test_method_name(self, fixture_name):
         """Test description."""
         # Arrange
         expected_result = {"success": True}
-        
+
         # Act
         result = await executor.method_under_test()
-        
+
         # Assert
         assert result == expected_result
 ```
 
 ### Mocking Guidelines
+
 - Mock external APIs (Gemini AI)
 - Mock browser interactions when testing logic
 - Use real browser for integration tests
@@ -153,17 +165,21 @@ class TestBrowserExecutor:
 ## 🔍 Debugging Tests
 
 ### Verbose Logging
+
 ```bash
 pytest -v -s --log-level=DEBUG
 ```
 
 ### Run Single Test with Debugging
+
 ```bash
 pytest tests/test_executor.py::test_specific_function -v -s
 ```
 
 ### Browser Debugging
+
 For integration tests, you can run with headed browser:
+
 ```bash
 HEADLESS_MODE=false pytest tests/integration/
 ```
@@ -179,6 +195,7 @@ When contributing new features:
 5. **Update this documentation**
 
 ### Test PR Checklist
+
 - [ ] All new code has tests
 - [ ] Tests pass locally
 - [ ] Coverage maintains > 90%
@@ -188,12 +205,15 @@ When contributing new features:
 ## 🚨 Known Issues
 
 ### Flaky Tests
+
 Some tests may be flaky due to:
+
 - Network timeouts
 - Browser timing issues
 - AI API rate limiting
 
 ### Workarounds
+
 - Retry failed tests
 - Use appropriate timeouts
 - Mock unreliable dependencies
@@ -201,6 +221,7 @@ Some tests may be flaky due to:
 ## 📊 Test Reports
 
 Test reports are generated in:
+
 - `htmlcov/`: Coverage HTML reports
 - `pytest_reports/`: Test execution reports
 - `performance/`: Performance benchmarks
@@ -208,6 +229,7 @@ Test reports are generated in:
 ## 🔧 Continuous Integration
 
 Tests run automatically on:
+
 - Pull requests to master
 - Pushes to master branch
 - Scheduled nightly runs
