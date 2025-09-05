@@ -1,10 +1,7 @@
 name: 🤖 AI Browser Agent CI/CD
 
 on:
-  push:
-    branches: [master, main]
-  pull_request:
-    branches: [master]
+  workflow_dispatch:   
 
 env:
   PYTHON_VERSION: "3.11"
