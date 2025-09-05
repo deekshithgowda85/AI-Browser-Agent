@@ -89,7 +89,7 @@ pip install playwright httpx python-dotenv
 ```bash
 # 1. Clone the repository
 git clone https://github.com/deekshithgowda85/AI-Browser-Agent.git
-cd AI-Browser-Agent
+cd Browser_Agent
 
 # 2. Set up virtual environment
 python -m venv .venv
@@ -376,11 +376,21 @@ We welcome contributions! Here's how you can help:
 
 </div>
 
+### 🌿 **Important: All contributions should target the `master` branch**
+
 1. 🍴 **Fork** the repository
-2. 🌿 **Create** a feature branch
+2. 🌿 **Create** a feature branch from `master`
 3. 💻 **Make** your changes
 4. ✅ **Test** thoroughly
-5. 📤 **Submit** a pull request
+5. 📤 **Submit** a pull request to `master`
+
+**Branch Strategy:**
+- **`master`** - Main development branch (target for PRs)
+- **`main`** - Stable release branch
+- **`feature/*`** - Feature development branches
+- **`bugfix/*`** - Bug fix branches
+
+See our [Contributing Guide](CONTRIBUTING.md) for detailed guidelines.
 
 ---
 
